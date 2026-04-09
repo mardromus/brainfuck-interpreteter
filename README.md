@@ -20,7 +20,7 @@ Simply clone this repository and double click the `index.html` file to open it i
 ### Option 2: Local Web Server
 If you'd like to test via a local hotrod environment:
 ```bash
-git clone https://github.com/mardromus/brainfuck-interpreteter.git
+git clone https://github.com/mardromus/brainfuck-interpreter.git
 cd brainfuck-interpreteter
 npx serve -p 5000 .
 ```
