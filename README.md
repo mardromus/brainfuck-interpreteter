@@ -1,4 +1,4 @@
-# 🧠 Mathematical Matrix Brainfuck Interpreter
+# 🧠 Mathematical Matrix Brainfuck Interpreter(Memory Tape Visualization)
 
 A highly stylized, hyper-performant, single-page web application that interprets Brainfuck code with a visual aesthetic heavily inspired by classical cyber-punk and "The Matrix". Designed to look sleek, responsive, and incredibly mathematical.
 
